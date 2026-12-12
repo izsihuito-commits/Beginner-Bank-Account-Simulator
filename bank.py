@@ -1,6 +1,8 @@
+
 def main():
     history=[]
-    balance=10000
+    initial_balance=10000
+    balance=initial_balance
     deposit_total=0
     withdraw_total=0
     operations=["1. Deposit money","2. Withdraw money","3. View transaction history","4. View current balance","5. Exit"]
@@ -27,7 +29,7 @@ def main():
             elif operation==4:
                 balance=money_balance(balance)
             elif operation==5:
-                print("Inital Balance: 10000")
+                print(f"Inital Balance: {initial_balance}")
                 print(f"Total Deposited: {deposit_total}")
                 print(f"Total Withdrawn: {withdraw_total}")
                 print(f"Current Balance: {balance}\n")
